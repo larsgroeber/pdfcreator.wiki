@@ -4,9 +4,9 @@ Die Template Syntax ist elementarer Bestandteil des **PDFCreators** und ermögli
 
 Die Template Syntax basiert auf verschiedenen Arten von _Template Feldern_, die der folgenden Syntax folgen:
 ```
-<BGL> <Inhalt> ; <Kommentar> <BGR>
+<BGL> <Inhalt> [; <Kommentar>] <BGR>
 ```
-Hier steht `BGL`/`BGR` für "Begrenzung links/rechts". `Inhalt` und `Kommentar` sind jeweils reiner Text.
+Hier steht `BGL`/`BGR` für "Begrenzung links/rechts". `Inhalt` und `Kommentar` sind jeweils reiner Text. `Kommentar` ist optional.
 
 ## Feldtypen
 
