@@ -38,9 +38,9 @@ Beispiel:
 ### Ausdrücke
 _Ausdrücke_ sind die mächtigsten Feldtypen und ermöglichen es, Berechnungen auszuführen oder Variablen und Platzhalter zu manipulieren. Das Feld wird dabei mit dem Ergebnis des Ausdrucks ersetzt. Die Syntax ist wie folgt:
 ```
-<= <Ausdruck> ; <Kommentar> =>
+<= <Ausdruck> =>
 ```
-`Ausdruck` kann hierbei Leerzeichen enthalten. Es kann auf Variablen und Platzhalter mit `$NAME` zugegriffen werden.
+`Ausdruck` kann hierbei Leerzeichen enthalten. Es kann auf Variablen und Platzhalter mit `$NAME` zugegriffen werden. Ausdrücke werden nicht im Client (Browser) angezeigt und haben daher keine Kommentarfunktion.
 
 Beispiel:
 ```
