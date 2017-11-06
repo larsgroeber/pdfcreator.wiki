@@ -50,3 +50,28 @@ Beispiele:
 
 ## Konditionen
 
+Um Konditionen zu verwenden, wird der sogenannte ternäre Operator `?:` verwendet werden. Er funktioniert nach der folgenden Anweisung:
+```
+<Kondition> ? <Wahr> : <Falsch>
+```
+Ist die Kondition wahr (true) wird der Wert in `<Wahr>` zurückgegeben, anderenfalls (false) `<Falsch>`.
+
+Die Kondition kann die folgenden Operatoren verwenden:
+* `==`/`!=` für Test auf Gleichheit/Ungleichheit
+* `<`/`>` für Test auf echt größer/kleiner
+* `<=`/`>=` für Test auf größer/kleiner gleich
+
+Zusätzlich können mehrere Konditionen mit `&&` (logisches und) bzw. `||` (logisches oder) verknüpft werden.
+
+Beispiele:
+```
+<// Angenommen <Stunden> ist 10, dann geben die folgenden Ausdrücke "Wahr" zurück //>
+<= <Stunden> == 10 ? "Wahr" : "Falsch" =>
+<= <Stunden> <= 10 ? "Wahr" : "Falsch" =>
+<= <Stunden> != 11 ? "Wahr" : "Falsch" =>
+<= <Stunden> == 10 && <Stunden> < 11 ? "Wahr" : "Falsch" =>
+
+<// Es können auch Manipulationen in Wahr/Falsch Blöcken stehen: //>
+<$ Hat_Bachelorabschluss ; "ja", alles andere falsch $>
+<= Hat_Bachelorabschluss == "ja" ? <Stunden> * 11 : <Stunden> * 9.5 =>
+```
