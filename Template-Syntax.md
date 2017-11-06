@@ -20,7 +20,7 @@ Ein _Platzhalter_ ist der einfachste Feldtyp und ermöglicht es, beliebigen Text
 Beispiel:
 ```
 << Name >>
-<< Name_des_TeilnehmerIn ; Hier bitte den Namen des Teilnehmers/der Teilnehmerin eintragen >>
+<< Name_der_TeilnehmerIn ; Hier bitte den Namen des Teilnehmers/der Teilnehmerin eintragen >>
 ```
 
 ### Variablen
@@ -40,10 +40,11 @@ _Ausdrücke_ sind die mächtigsten Feldtypen und ermöglichen es, Berechnungen a
 ```
 <= <Ausdruck> =>
 ```
-`Ausdruck` kann hierbei Leerzeichen enthalten. Es kann auf Variablen und Platzhalter mit `$NAME` zugegriffen werden. Ausdrücke werden nicht im Client (Browser) angezeigt und haben daher keine Kommentarfunktion.
+`Ausdruck` kann hierbei Leerzeichen enthalten. Es kann auf Variablen und Platzhalter mit `<NAME>` zugegriffen werden. Ausdrücke werden nicht im Client (Browser) angezeigt und haben daher keine Kommentarfunktion.
 
 Beispiel:
 ```
 <$ Stunden $>
-<= $Stunden * 10 =>
+<= <Stunden> * 10 =>
 ```
+[[Weitere Informationen zu Ausdrücken|Ausdrücke]]
