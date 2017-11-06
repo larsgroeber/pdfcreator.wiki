@@ -48,3 +48,10 @@ Beispiel:
 <= <Stunden> * 10 =>
 ```
 [[Weitere Informationen zu Ausdrücken|Ausdrücke]]
+
+### Kommentare
+
+_Kommentare_ werden vom Template Parser ignoriert und dienen nur der Dokumentation:
+```
+<// Kommentar //>
+```
