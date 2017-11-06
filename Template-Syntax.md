@@ -24,7 +24,7 @@ Beispiel:
 ```
 
 ### Variablen
-_Variablen_ werden nicht ersetzt, sondern ermöglichen es, sie in _Ausdrücken_ zu nutzen. Die Syntax ist wie folgt:
+_Variablen_ werden nicht ersetzt, sondern ermöglichen es, sie in _Ausdrücken_ zu nutzen und erscheinen nicht im fertigen Dokument. Die Syntax ist wie folgt:
 ```
 <$ <Variablen-Name> ; <Kommentar> $>
 ```
